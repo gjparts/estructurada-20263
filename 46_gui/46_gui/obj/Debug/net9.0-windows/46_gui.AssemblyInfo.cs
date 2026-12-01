@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("46_gui")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+abc2a1a9bfe63afbda697c7787ed7984a2e559a8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de689edc37bd8eaf5592f9306832fb64337eccbe")]
 [assembly: System.Reflection.AssemblyProductAttribute("46_gui")]
 [assembly: System.Reflection.AssemblyTitleAttribute("46_gui")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
