@@ -11,6 +11,10 @@
       "RelativeMoniker": "D:0:0:{0B22E7CD-0124-45B7-B772-482B23F3B745}|16_Abstraccion\\16_Abstraccion.csproj|solutionrelative:16_abstraccion\\servivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{0B22E7CD-0124-45B7-B772-482B23F3B745}|16_Abstraccion\\16_Abstraccion.csproj|c:\\programas unah\\2026-3\\programacion estructurada\\16_abstraccion\\16_abstraccion\\humano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B22E7CD-0124-45B7-B772-482B23F3B745}|16_Abstraccion\\16_Abstraccion.csproj|solutionrelative:16_abstraccion\\humano.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0B22E7CD-0124-45B7-B772-482B23F3B745}|16_Abstraccion\\16_Abstraccion.csproj|c:\\programas unah\\2026-3\\programacion estructurada\\16_abstraccion\\16_abstraccion\\gato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0B22E7CD-0124-45B7-B772-482B23F3B745}|16_Abstraccion\\16_Abstraccion.csproj|solutionrelative:16_abstraccion\\gato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -22,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -31,6 +35,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Humano.cs",
+              "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Estructurada\\16_Abstraccion\\16_Abstraccion\\Humano.cs",
+              "RelativeDocumentMoniker": "16_Abstraccion\\Humano.cs",
+              "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Estructurada\\16_Abstraccion\\16_Abstraccion\\Humano.cs",
+              "RelativeToolTip": "16_Abstraccion\\Humano.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T15:10:54.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Gato.cs",
               "DocumentMoniker": "C:\\Programas UNAH\\2026-3\\Programacion Estructurada\\16_Abstraccion\\16_Abstraccion\\Gato.cs",
               "RelativeDocumentMoniker": "16_Abstraccion\\Gato.cs",
@@ -38,8 +55,7 @@
               "RelativeToolTip": "16_Abstraccion\\Gato.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAIA3wBwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T15:24:30.262Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T15:24:30.262Z"
             },
             {
               "$type": "Document",
@@ -49,7 +65,7 @@
               "RelativeDocumentMoniker": "16_Abstraccion\\SerVivo.cs",
               "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Estructurada\\16_Abstraccion\\16_Abstraccion\\SerVivo.cs",
               "RelativeToolTip": "16_Abstraccion\\SerVivo.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAwwCYAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAwEsAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T15:11:50.678Z",
               "EditorCaption": ""
@@ -62,7 +78,7 @@
               "RelativeDocumentMoniker": "16_Abstraccion\\Program.cs",
               "ToolTip": "C:\\Programas UNAH\\2026-3\\Programacion Estructurada\\16_Abstraccion\\16_Abstraccion\\Program.cs",
               "RelativeToolTip": "16_Abstraccion\\Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAkAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwDAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T15:11:11.954Z",
               "EditorCaption": ""
