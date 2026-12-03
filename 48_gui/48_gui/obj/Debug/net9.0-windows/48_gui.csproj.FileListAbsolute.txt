@@ -1,0 +1,17 @@
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\bin\Debug\net9.0-windows\48_gui.exe
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\bin\Debug\net9.0-windows\48_gui.deps.json
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\bin\Debug\net9.0-windows\48_gui.runtimeconfig.json
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\bin\Debug\net9.0-windows\48_gui.dll
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\bin\Debug\net9.0-windows\48_gui.pdb
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\_48_gui.Form1.resources
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.csproj.GenerateResource.cache
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.AssemblyInfoInputs.cache
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.AssemblyInfo.cs
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.csproj.CoreCompileInputs.cache
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.sourcelink.json
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.dll
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\refint\48_gui.dll
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.pdb
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\48_gui.genruntimeconfig.cache
+C:\Programas UNAH\2026-3\Programacion Estructurada\48_gui\48_gui\obj\Debug\net9.0-windows\ref\48_gui.dll
